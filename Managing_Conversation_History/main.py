@@ -16,7 +16,7 @@ if not os.getenv("OPENAI_API_KEY"):
 # LLM（大規模言語モデル）をOpenRouterのDeepSeekに設定
 dspy.settings.configure(
     lm=dspy.LM(
-        "openai/deepseek/deepseek-r1-0528:free",
+        "openai/deepseek/deepseek-chat-v3-0324:free",
         base_url="https://openrouter.ai/api/v1",
     )
 )
